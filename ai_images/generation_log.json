@@ -1,0 +1,488 @@
+[
+  {
+    "file": "g1_03.png",
+    "group": "g1",
+    "prompt": "dashcam photo, forward-facing windshield view, photorealistic, Vietnamese suburban street, small child in school uniform stepping out from behind a parked bus, morning",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, overexposed, interior of car, steering wheel",
+    "seed": 1739,
+    "steps": 28,
+    "guidance_scale": 7.5,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false,
+    "round": 1
+  },
+  {
+    "file": "g1_09.png",
+    "group": "g1",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, a large white bus parked at the curb on the right, a small child in school uniform stepping out from behind the bus into the road, Vietnamese residential street, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3141,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g1_11.png",
+    "group": "g1",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, a city bus parked on the roadside, a little girl running into the street from behind the bus, Vietnamese town street, sunny",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3151,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g1_12.png",
+    "group": "g1",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, a city bus parked on the roadside, a little girl running into the street from behind the bus, Vietnamese town street, sunny",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 2728,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g1_14.png",
+    "group": "g1",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, a parked yellow bus on the right side, a boy stepping out from the front of the bus onto the road, Vietnam, overcast morning",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 2738,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g1_17.png",
+    "group": "g1",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, a long parked bus on the left of the street, a child about to cross the road in front of the bus, Vietnamese neighbourhood, daylight",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3181,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g2_05.png",
+    "group": "g2",
+    "prompt": "dashcam photo, forward-facing windshield view, photorealistic, Vietnamese city road at night in heavy rain, a person crossing in front of a bus, street lights reflecting",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, overexposed, interior of car, steering wheel",
+    "seed": 1749,
+    "steps": 28,
+    "guidance_scale": 7.5,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false,
+    "round": 1
+  },
+  {
+    "file": "g2_11.png",
+    "group": "g2",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, rainy night, a man in a raincoat crossing the street ahead, Vietnamese city road, street lamps, wet road",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3151,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g2_13.png",
+    "group": "g2",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, heavy rain at night, a pedestrian with an umbrella crossing the road in front of a bus, Hanoi",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3161,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g2_14.png",
+    "group": "g2",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, heavy rain at night, a pedestrian with an umbrella crossing the road in front of a bus, Hanoi",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 2738,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g2_16.png",
+    "group": "g2",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, rainy night in Vietnam, a woman crossing the road ahead, a car with headlights coming, wet asphalt",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 2748,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g2_17.png",
+    "group": "g2",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, Hanoi night, downpour, two pedestrians crossing the street ahead, a parked bus on the roadside",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3181,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g2_19.png",
+    "group": "g2",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, night street in heavy rain, pedestrian crossing at a zebra crossing, a car ahead with red taillights, Vietnam",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3191,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g3_03.png",
+    "group": "g3",
+    "prompt": "dashcam photo, forward-facing windshield view, photorealistic, narrow alley in Hanoi, cars parked on both sides, several people walking, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, overexposed, interior of car, steering wheel",
+    "seed": 1739,
+    "steps": 28,
+    "guidance_scale": 7.5,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false,
+    "round": 1
+  },
+  {
+    "file": "g3_04.png",
+    "group": "g3",
+    "prompt": "dashcam photo, forward-facing windshield view, photorealistic, narrow alley in Hanoi, cars parked on both sides, several people walking, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, overexposed, interior of car, steering wheel",
+    "seed": 2728,
+    "steps": 28,
+    "guidance_scale": 7.5,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false,
+    "round": 1
+  },
+  {
+    "file": "g3_10.png",
+    "group": "g3",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, narrow Vietnamese alley, parked cars on both sides, three people walking toward the camera, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 2718,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g3_11.png",
+    "group": "g3",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, narrow alley in Vietnam, a car parked by the wall, a group of people walking in the middle of the alley, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3151,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g3_12.png",
+    "group": "g3",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, narrow alley in Vietnam, a car parked by the wall, a group of people walking in the middle of the alley, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 2728,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g4_11.png",
+    "group": "g4",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, thick fog, a bus driving ahead, two cars, a pedestrian walking on the road shoulder, Vietnam",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3151,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g4_14.png",
+    "group": "g4",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, foggy morning on a Vietnamese town road, a bus ahead, cars, people at the roadside, low visibility",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 2738,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g4_16.png",
+    "group": "g4",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, strong backlight, sun glare behind a bus and cars ahead, silhouette of a pedestrian at the roadside, Vietnamese road",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 2748,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g4_17.png",
+    "group": "g4",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, low sun facing the camera, a bus and a car ahead on the road, a person on the roadside, hazy, Vietnam",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3181,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g4_19.png",
+    "group": "g4",
+    "round": 2,
+    "prompt": "dashcam photo, road view from a car, photorealistic, sharp focus, mist on a Vietnamese highway, a truck and a bus ahead, a person walking beside the road",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, interior of car, steering wheel, windshield frame, dashboard, rearview mirror, black border, light trails, long exposure, motion blur, oversaturated neon, aerial view, drone view, empty road",
+    "seed": 3191,
+    "steps": 28,
+    "guidance_scale": 8.0,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false
+  },
+  {
+    "file": "g5_01.png",
+    "group": "g5",
+    "prompt": "dashcam photo, forward-facing windshield view, photorealistic, crowded Vietnamese city street at rush hour, buses, cars, pedestrians",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, overexposed, interior of car, steering wheel",
+    "seed": 1729,
+    "steps": 28,
+    "guidance_scale": 7.5,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false,
+    "round": 1
+  },
+  {
+    "file": "g5_04.png",
+    "group": "g5",
+    "prompt": "dashcam photo, forward-facing windshield view, photorealistic, Ho Chi Minh City street at rush hour, traffic jam with buses and cars, pedestrians crossing",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, overexposed, interior of car, steering wheel",
+    "seed": 2728,
+    "steps": 28,
+    "guidance_scale": 7.5,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false,
+    "round": 1
+  },
+  {
+    "file": "g5_05.png",
+    "group": "g5",
+    "prompt": "dashcam photo, forward-facing windshield view, photorealistic, busy Hanoi avenue at evening rush hour, city buses and cars, people walking on the sidewalk",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, overexposed, interior of car, steering wheel",
+    "seed": 1749,
+    "steps": 28,
+    "guidance_scale": 7.5,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false,
+    "round": 1
+  },
+  {
+    "file": "g5_08.png",
+    "group": "g5",
+    "prompt": "dashcam photo, forward-facing windshield view, photorealistic, crowded Vietnamese street, rush hour, a city bus and many cars, pedestrians between vehicles",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted face, extra limbs, extra legs, fused bodies, warped wheels, text, watermark, logo, blurry, close-up, overexposed, interior of car, steering wheel",
+    "seed": 2748,
+    "steps": 28,
+    "guidance_scale": 7.5,
+    "size": [
+      640,
+      384
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "safety_flagged": false,
+    "round": 1
+  }
+]
